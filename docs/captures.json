@@ -2,6 +2,186 @@
   "version": 1,
   "runs": [
     {
+      "id": "2026-12-26T11-02-04.544Z",
+      "startedAt": "2026-12-26T11:02:04.544Z",
+      "pages": [
+        {
+          "id": "poddar",
+          "title": "Poddar",
+          "url": "https://www.sverigesradio.se/poddar"
+        },
+        {
+          "id": "barn",
+          "title": "Barn",
+          "url": "https://www.sverigesradio.se/barn"
+        },
+        {
+          "id": "barn-3-8-ar",
+          "title": "Barn 3-8 år",
+          "url": "https://www.sverigesradio.se/barn/3-8-ar"
+        },
+        {
+          "id": "barn-9-13-ar",
+          "title": "Barn 9-13 år",
+          "url": "https://www.sverigesradio.se/barn/9-13-ar"
+        }
+      ],
+      "captures": [
+        {
+          "capturedAt": "2026-12-26T11:02:15.393Z",
+          "width": 1440,
+          "height": 6812,
+          "thumbnailWidth": 720,
+          "thumbnailHeight": 840,
+          "pageId": "poddar",
+          "url": "https://www.sverigesradio.se/poddar",
+          "layout": "desktop",
+          "viewport": {
+            "width": 1440,
+            "height": 900
+          },
+          "isMobile": false,
+          "hasTouch": false,
+          "deviceScaleFactor": 1,
+          "image": "screenshots/poddar/desktop/2026-12-26T11-02-04.544Z.webp",
+          "thumbnail": "thumbnails/poddar/desktop/2026-12-26T11-02-04.544Z.webp"
+        },
+        {
+          "capturedAt": "2026-12-26T11:02:25.362Z",
+          "width": 390,
+          "height": 7646,
+          "thumbnailWidth": 360,
+          "thumbnailHeight": 840,
+          "pageId": "poddar",
+          "url": "https://www.sverigesradio.se/poddar",
+          "layout": "mobile",
+          "viewport": {
+            "width": 390,
+            "height": 844
+          },
+          "isMobile": true,
+          "hasTouch": true,
+          "deviceScaleFactor": 1,
+          "image": "screenshots/poddar/mobile/2026-12-26T11-02-04.544Z.webp",
+          "thumbnail": "thumbnails/poddar/mobile/2026-12-26T11-02-04.544Z.webp"
+        },
+        {
+          "capturedAt": "2026-12-26T11:02:34.934Z",
+          "width": 1440,
+          "height": 7617,
+          "thumbnailWidth": 720,
+          "thumbnailHeight": 840,
+          "pageId": "barn",
+          "url": "https://www.sverigesradio.se/barn",
+          "layout": "desktop",
+          "viewport": {
+            "width": 1440,
+            "height": 900
+          },
+          "isMobile": false,
+          "hasTouch": false,
+          "deviceScaleFactor": 1,
+          "image": "screenshots/barn/desktop/2026-12-26T11-02-04.544Z.webp",
+          "thumbnail": "thumbnails/barn/desktop/2026-12-26T11-02-04.544Z.webp"
+        },
+        {
+          "capturedAt": "2026-12-26T11:02:46.480Z",
+          "width": 390,
+          "height": 8510,
+          "thumbnailWidth": 360,
+          "thumbnailHeight": 840,
+          "pageId": "barn",
+          "url": "https://www.sverigesradio.se/barn",
+          "layout": "mobile",
+          "viewport": {
+            "width": 390,
+            "height": 844
+          },
+          "isMobile": true,
+          "hasTouch": true,
+          "deviceScaleFactor": 1,
+          "image": "screenshots/barn/mobile/2026-12-26T11-02-04.544Z.webp",
+          "thumbnail": "thumbnails/barn/mobile/2026-12-26T11-02-04.544Z.webp"
+        },
+        {
+          "capturedAt": "2026-12-26T11:02:55.789Z",
+          "width": 1440,
+          "height": 6931,
+          "thumbnailWidth": 720,
+          "thumbnailHeight": 840,
+          "pageId": "barn-3-8-ar",
+          "url": "https://www.sverigesradio.se/barn/3-8-ar",
+          "layout": "desktop",
+          "viewport": {
+            "width": 1440,
+            "height": 900
+          },
+          "isMobile": false,
+          "hasTouch": false,
+          "deviceScaleFactor": 1,
+          "image": "screenshots/barn-3-8-ar/desktop/2026-12-26T11-02-04.544Z.webp",
+          "thumbnail": "thumbnails/barn-3-8-ar/desktop/2026-12-26T11-02-04.544Z.webp"
+        },
+        {
+          "capturedAt": "2026-12-26T11:03:06.034Z",
+          "width": 390,
+          "height": 7781,
+          "thumbnailWidth": 360,
+          "thumbnailHeight": 840,
+          "pageId": "barn-3-8-ar",
+          "url": "https://www.sverigesradio.se/barn/3-8-ar",
+          "layout": "mobile",
+          "viewport": {
+            "width": 390,
+            "height": 844
+          },
+          "isMobile": true,
+          "hasTouch": true,
+          "deviceScaleFactor": 1,
+          "image": "screenshots/barn-3-8-ar/mobile/2026-12-26T11-02-04.544Z.webp",
+          "thumbnail": "thumbnails/barn-3-8-ar/mobile/2026-12-26T11-02-04.544Z.webp"
+        },
+        {
+          "capturedAt": "2026-12-26T11:03:14.372Z",
+          "width": 1440,
+          "height": 6108,
+          "thumbnailWidth": 720,
+          "thumbnailHeight": 840,
+          "pageId": "barn-9-13-ar",
+          "url": "https://www.sverigesradio.se/barn/9-13-ar",
+          "layout": "desktop",
+          "viewport": {
+            "width": 1440,
+            "height": 900
+          },
+          "isMobile": false,
+          "hasTouch": false,
+          "deviceScaleFactor": 1,
+          "image": "screenshots/barn-9-13-ar/desktop/2026-12-26T11-02-04.544Z.webp",
+          "thumbnail": "thumbnails/barn-9-13-ar/desktop/2026-12-26T11-02-04.544Z.webp"
+        },
+        {
+          "capturedAt": "2026-12-26T11:03:24.132Z",
+          "width": 390,
+          "height": 6899,
+          "thumbnailWidth": 360,
+          "thumbnailHeight": 840,
+          "pageId": "barn-9-13-ar",
+          "url": "https://www.sverigesradio.se/barn/9-13-ar",
+          "layout": "mobile",
+          "viewport": {
+            "width": 390,
+            "height": 844
+          },
+          "isMobile": true,
+          "hasTouch": true,
+          "deviceScaleFactor": 1,
+          "image": "screenshots/barn-9-13-ar/mobile/2026-12-26T11-02-04.544Z.webp",
+          "thumbnail": "thumbnails/barn-9-13-ar/mobile/2026-12-26T11-02-04.544Z.webp"
+        }
+      ]
+    },
+    {
       "id": "2026-12-25T11-01-55.562Z",
       "startedAt": "2026-12-25T11:01:55.562Z",
       "pages": [
